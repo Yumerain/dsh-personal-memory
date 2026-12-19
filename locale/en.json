@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Personal memory",
+    "description": "Maintains a local SQLite memory that the assistant can recall through a guarded tool. The Memory management page in the left sidebar lets you review, correct, confirm, mark for verification, and permanently delete memories. Sensitive cross-scene memories need the user's permission for each use; temporary observations expire unless confirmed. The plugin keeps only compact source excerpts, not raw conversation transcripts."
+  }
+}

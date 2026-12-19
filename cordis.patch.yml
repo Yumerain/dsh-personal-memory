@@ -1,0 +1,4 @@
+- insert:
+    - id: personal-memory
+      name: '@local/dsh-personal-memory'
+      config: {}

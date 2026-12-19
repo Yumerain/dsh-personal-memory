@@ -1,0 +1,41 @@
+{
+  "name": "@local/dsh-personal-memory",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local, user-controlled personal memory for DeepSeek Harness, with an SQLite store, an assistant tool, and a management page.",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "lib",
+    "locale/*.json",
+    "README.md",
+    "VALIDATION.md",
+    "icon.svg",
+    "test"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": "^24.22.3 || >=26.13.1",
+    "dsh": "^0.3.0-rc.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
